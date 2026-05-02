@@ -1,0 +1,10 @@
+bin/
+obj/
+.dotnet-home/
+
+**/bin/
+**/obj/
+
+*.user
+*.suo
+*.log
