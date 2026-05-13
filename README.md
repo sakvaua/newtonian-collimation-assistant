@@ -42,6 +42,41 @@ dotnet run --project .\CollimationAssistant.Tests\CollimationAssistant.Tests.csp
 dotnet build .\CollimationAssistant.NINAPlugin\CollimationAssistant.NINAPlugin.csproj -f net10.0-windows
 ```
 
+## Install Precompiled Plugin
+
+The repository includes a compiled Release build in:
+
+```text
+dist\Newtonian Collimation Assistant
+```
+
+To install it without building from source:
+
+1. Close NINA.
+2. Download this repository from GitHub, or clone it locally.
+3. Copy the whole folder:
+
+```text
+dist\Newtonian Collimation Assistant
+```
+
+into:
+
+```text
+%LOCALAPPDATA%\NINA\Plugins\
+```
+
+The final folder should be:
+
+```text
+%LOCALAPPDATA%\NINA\Plugins\Newtonian Collimation Assistant
+```
+
+4. Start NINA again.
+5. Open the dockable panel named `Newtonian Collimation Assistant`.
+
+If Windows blocks downloaded DLLs, right-click the copied DLL files, open `Properties`, and choose `Unblock`, or unblock the downloaded ZIP before extracting it.
+
 ## Manual Install
 
 The easiest local install path is:
